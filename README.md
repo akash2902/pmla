@@ -4,6 +4,10 @@
 
 Built for **Respective Constituency, based on your area** · Powered by AI · Built on Firebase
 
+### 🔑 Logging credentials
+* **Citizen login:** You can register and would be signed in if want a sample:- email-  rama@gmail.com password- rama123 .
+* **For MLA login:** Select the constituecny and click on verify and proceed if chosing dwarka constituency then enter the pin 123456 and else 112233
+
 ---
 
 ## 👥 Who Uses This & How
