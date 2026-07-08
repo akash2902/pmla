@@ -49,7 +49,7 @@ const CONSTITUENCIES = [
     mla_name: "Rekha Gupta",
     mla_party: "BJP",
     mla_phone_demo: "9999999999",
-    mla_photo_url: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
+    mla_photo_url: "",
     geo_bounds: {
       north: 28.6100,
       south: 28.5600,
@@ -74,7 +74,7 @@ const CONSTITUENCIES = [
     mla_name: "Vinay Mishra",
     mla_party: "AAP",
     mla_phone_demo: "9999999998",
-    mla_photo_url: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80",
+    mla_photo_url: "",
     geo_bounds: {
       north: 28.6300,
       south: 28.5700,
@@ -98,7 +98,7 @@ const CONSTITUENCIES = [
     mla_name: "Armaan Khan",
     mla_party: "SP",
     mla_phone_demo: "9999999997",
-    mla_photo_url: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
+    mla_photo_url: "",
     geo_bounds: {
       north: 26.8900,
       south: 26.8300,
@@ -121,7 +121,7 @@ const CONSTITUENCIES = [
     mla_name: "M. Krishnappa",
     mla_party: "BJP",
     mla_phone_demo: "9999999996",
-    mla_photo_url: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80",
+    mla_photo_url: "",
     geo_bounds: {
       north: 12.9200,
       south: 12.8400,

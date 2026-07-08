@@ -8,57 +8,62 @@ Built for **Respective Constituency, based on your area** · Powered by AI · Bu
 
 ## 👥 Who Uses This & How
 
+### 👥 Guests (Unsigned-in Visitors)
+If you browse the site without signing in, you can still view what's happening in your area:
+* **What you can do:**
+  * Search and select any constituency across India.
+  * View the interactive issue map and active hotspots.
+  * Browse the list of reported complaints and solved cases.
+  * Read ongoing community chats and discussions.
+* **What you cannot do:**
+  * Report or submit a new issue.
+  * Upvote complaints to highlight their priority.
+  * Post comments, replies, or upload progress/proof photos in chats.
+
 ### 🏘️ Citizens (General Public)
-- **Sign In:** Click the bottom-right tab → Sign In → Email/Password tab → Register or Login
-- Report civic issues (road, water, electricity, drainage, garbage, safety) via **text, voice, or photo**
-- Upvote existing issues to signal priority
-- View issues on an **interactive map** with category hotspots
-- Discuss issues in a community thread
-- Browse resolved issues in the **Solved Archive**
+* **Sign In:** Click the profile icon in the bottom navbar and sign up/log in using your email and password.
+* **Action Center:**
+  * Report local civic issues (roads, water, electricity, sanitation, safety) via **text description, voice recordings, or photos**.
+  * Upvote existing issues to show solidarity and signal high priority.
+  * Participate in community discussion threads to add context.
+  * Check the **Solved Archive** to review completed works.
 
 ### 🌟 Yuva Neta (Community Moderator)
-- Promoted by Admin from the Admin panel
-- **Sign In:** Same as Citizens (Email/Password)
-- Appears with a special **profile badge** in the nav bar
-- Can upload a profile photo (shown in discussions)
-- Acts as a ground-level community representative and moderator
+* Promoted by the Admin directly from the admin dashboard.
+* **Sign In:** Sign in with your registered citizen email and password. You will automatically receive a distinct **Yuva-Neta** badge.
+* **Action Center:**
+  * Coordinate between local citizens and the MLA representation.
+  * View your mapped constituency directly in your profile sidebar.
+  * Review and verify completed works requested by the MLA.
+  * Step down or resign from your moderation duties directly from your profile settings.
 
 ### 🏛️ MLA (Legislator)
-- **Sign In:** Login page → Legislator tab → Phone OTP (use `+919999999999`, OTP `123456` for demo)
-- Views a **priority dashboard** — issues ranked by citizen upvotes
-- Sees **AI sentiment analysis** of community discussions
-- Can officially **sign off** and close resolved issues
-- Reviews constituency-wide stats and resolution rates
+* **Sign In:** Select the *Legislator* tab on the login screen and verify using your registered constituency PIN.
+* **Action Center:**
+  * **Dynamic Sorting Feed:** Sort active issues by **Priority** (combination of votes and activity), **Latest** reported, **Most Votes**, or **Most Discussion**.
+  * **Interactive Stat Filters:** Click on **Active Backlog**, **Solved Total**, or **Awaiting Verification** headers to filter your feed instantly.
+  * **Live Case Chat:** Communicate directly with citizens on specific complaints.
+  * **AI Analysis:** Read AI-summarized citizens' sentiment and suggested action steps for each case.
+  * **Initiate Work:** Mark cases as "In Progress" or request verification upon work completion. Once solved, modifying actions are locked with a certified solved badge.
 
-### 🔑 Admin
-- **Sign In:** Run `node scripts/create-admin.js` once to seed the account, then sign in via Email/Password
-- Promotes citizens to **Yuva Neta** role
-- Manages the **moderation queue** — status transitions (Under Review → In Progress → Solved)
-- Monitors **live active sessions** by role (Citizens, Yuva Neta, MLA)
-- Views **Ward Density Grid** of issue hotspots across the constituency
-- Can flush test data and manage user bans
+### 🔑 Admin (Operations Console)
+* **Sign In:** Admin credentials login page.
+* **Action Center:**
+  * **Moderator Management:** Promote citizens to Yuva-Neta moderators or demote them.
+  * **ECI Mapping:** Set credentials, phone numbers, and upload official profile pictures for MLA representatives of each constituency.
+  * **Active Session Details:** Monitor in real-time who is currently logged into the app (Guests, Citizens, Yuva-Netas, and MLAs), which constituencies they belong to, and their active session timers.
+  * **Community Moderation:** Review hotspots across the state, resolve user bans, and clear mock files.
 
 ---
 
 ## ⚡ What Makes This Different (USP)
 
-- 🤖 **AI does real work** — Gemini classifies complaints, validates photos, transcribes Hindi/English voice, and moderates comments automatically
-- 🗺️ **Live issue map** — every complaint is pinned and clustered on Google Maps in real-time
-- 🎤 **Voice in Hindi/English** — citizens can speak their complaint, AI transcribes and translates it
-- 🔐 **Multi-role system** — Citizens, Yuva Neta, MLA, and Admin each have dedicated experiences
-- 📊 **Priority intelligence** — MLA sees issues ranked by citizen demand, not filing order
-- 🛡️ **AI moderation** — spam, abuse, and irrelevant content is filtered before it reaches the feed
-
----
-
-## 🚀 Future Plans
-
-- 📱 **WhatsApp / SMS intake** — let citizens report issues without needing to open the app
-- 🗂️ **Census & public data overlay** — enrich hotspot maps with ward-level demographic data (NFHS, data.gov.in)
-- 📶 **Offline / PWA support** — report issues even with low connectivity
-- 🌐 **Multi-constituency rollout** — expand beyond Palam to all 70 Delhi constituencies
-- 🤝 **Reputation system** — Yuva Neta with high rep can close/verify resolved issues
-- 📣 **MLA broadcast** — official status update messages pushed to citizens on their reported issues
+* 🤖 **AI-Driven Assistance:** Gemini classifies complaints into categories, validates uploaded photos, transcribes voice inputs, and moderates offensive comments automatically.
+* 👥 **Consensus-Based Closure:** Completed issues are only officially resolved and moved to the *Solved Archive* when at least **3 Yuva-Neta moderators** review the work and cast verification votes.
+* 🗺️ **Visual Live Hotspots:** Every complaint is pinned on a central Google Map with glowing color circles indicating density.
+* 🗣️ **Multilingual Voice Intake:** Citizens can speak their complaints in Hindi or English, and the platform transcribes and processes it instantly.
+* 📊 **Smart Priority Feed:** The MLA sees issues sorted by citizen demand and discussion activity rather than simple chronological list order.
+* 🛡️ **Presence Heartbeat:** Real-time online indicators let administrators know which moderators are currently online to coordinate work.
 
 ---
 
@@ -67,13 +72,12 @@ Built for **Respective Constituency, based on your area** · Powered by AI · Bu
 | Layer | Technology |
 |---|---|
 | **Frontend** | Next.js 14, Tailwind CSS, Framer Motion |
-| **AI / ML** | Gemini 2.5 Flash (text classify, image validate, voice transcribe, comment moderate) |
+| **AI / ML** | Gemini 2.5 Flash (Classifying, validating, transcribing, moderating) |
 | **Maps** | Google Maps JavaScript API |
-| **Auth** | Firebase Authentication (Email/Password + Phone OTP) |
-| **Database** | Firebase Firestore (real-time) |
-| **Backend APIs** | Next.js API Routes (serverless) |
-| **Presence** | Firestore real-time session heartbeat |
-| **Deployment** | Vercel + Firebase Hosting ready |
+| **Auth** | Firebase Authentication (Email/Password + Manual PIN) |
+| **Database** | Firebase Firestore (real-time collections) |
+| **Backend APIs** | Next.js API Routes |
+| **Presence** | Firestore heartbeat collections |
 
 ---
 
@@ -99,19 +103,11 @@ NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
 NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=your_maps_key
 GEMINI_API_KEY=your_gemini_key
 GOOGLE_CLOUD_API_KEY=your_cloud_key
+FIREBASE_CLIENT_EMAIL=your_firebase_service_account_email
+FIREBASE_PRIVATE_KEY="your_firebase_private_key"
 ```
 
-**3. Seed the admin account** *(run once)*
-```bash
-node scripts/create-admin.js your@email.com yourpassword
-```
-
-**4. Deploy Firestore rules**
-```bash
-firebase deploy --only firestore:rules
-```
-
-**5. Start the dev server**
+**3. Start the dev server**
 ```bash
 npm run dev
 ```
