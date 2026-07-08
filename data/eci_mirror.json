@@ -1,0 +1,758 @@
+[
+  {
+    "eci_code": "DL-VS-01",
+    "name": "Narela",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Sharad Kumar",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999901",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.8700,
+      "south": 28.8200,
+      "east": 77.1600,
+      "west": 77.0800
+    },
+    "wards": ["Ward 1 - Narela", "Ward 2 - Bankner", "Ward 3 - Alipur"]
+  },
+  {
+    "eci_code": "DL-VS-02",
+    "name": "Burari",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Sanjeev Jha",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999902",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7900,
+      "south": 28.7200,
+      "east": 77.2300,
+      "west": 77.1700
+    },
+    "wards": ["Ward 4 - Burari", "Ward 5 - Kadipur", "Ward 6 - Mukundpur"]
+  },
+  {
+    "eci_code": "DL-VS-03",
+    "name": "Timarpur",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Dilip Pandey",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999903",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7200,
+      "south": 28.6700,
+      "east": 77.2400,
+      "west": 77.1900
+    },
+    "wards": ["Ward 7 - Timarpur", "Ward 8 - Wazirabad", "Ward 9 - Nehru Vihar"]
+  },
+  {
+    "eci_code": "DL-VS-04",
+    "name": "Adarsh Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Pawan Kumar Sharma",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999904",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7300,
+      "south": 28.6900,
+      "east": 77.1800,
+      "west": 77.1400
+    },
+    "wards": ["Ward 10 - Adarsh Nagar", "Ward 11 - Model Town B", "Ward 12 - Jahangirpuri"]
+  },
+  {
+    "eci_code": "DL-VS-05",
+    "name": "Badli",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Ajesh Yadav",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999905",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7600,
+      "south": 28.7100,
+      "east": 77.1700,
+      "west": 77.1100
+    },
+    "wards": ["Ward 13 - Badli", "Ward 14 - Samaypur Badli", "Ward 15 - Libaspur"]
+  },
+  {
+    "eci_code": "DL-VS-06",
+    "name": "Rithala",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Mohinder Goyal",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999906",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7400,
+      "south": 28.6900,
+      "east": 77.1200,
+      "west": 77.0600
+    },
+    "wards": ["Ward 16 - Rithala", "Ward 17 - Rohini A", "Ward 18 - Rohini B"]
+  },
+  {
+    "eci_code": "DL-VS-07",
+    "name": "Bawana",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Jai Bhagwan Upkar",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999907",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.8400,
+      "south": 28.7500,
+      "east": 77.0900,
+      "west": 76.9800
+    },
+    "wards": ["Ward 19 - Bawana", "Ward 20 - Kanjhawala", "Ward 21 - Narela Mandi"]
+  },
+  {
+    "eci_code": "DL-VS-08",
+    "name": "Mundka",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Dharampal Lakra",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999908",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7100,
+      "south": 28.6500,
+      "east": 77.0600,
+      "west": 76.9200
+    },
+    "wards": ["Ward 22 - Mundka", "Ward 23 - Nangloi Jat B", "Ward 24 - Karala"]
+  },
+  {
+    "eci_code": "DL-VS-09",
+    "name": "Kirari",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Ritu Raj Govind",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999909",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7100,
+      "south": 28.6700,
+      "east": 77.0800,
+      "west": 77.0300
+    },
+    "wards": ["Ward 25 - Kirari", "Ward 26 - Prem Nagar", "Ward 27 - Mubarakpur"]
+  },
+  {
+    "eci_code": "DL-VS-10",
+    "name": "Sultanpur Majra",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Mukesh Kumar Ahlawat",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999910",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7000,
+      "south": 28.6700,
+      "east": 77.1000,
+      "west": 77.0600
+    },
+    "wards": ["Ward 28 - Sultanpur Majra", "Ward 29 - Pooth Kalan", "Ward 30 - Mangolpuri A"]
+  },
+  {
+    "eci_code": "DL-VS-11",
+    "name": "Nangloi Jat",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Raghuvinder Shokeen",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999911",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6800,
+      "south": 28.6400,
+      "east": 77.0900,
+      "west": 77.0300
+    },
+    "wards": ["Ward 31 - Nangloi Jat A", "Ward 32 - Nihal Vihar", "Ward 33 - Kamruddin Nagar"]
+  },
+  {
+    "eci_code": "DL-VS-12",
+    "name": "Mangol Puri",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Rakhi Birla",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999912",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6900,
+      "south": 28.6600,
+      "east": 77.1200,
+      "west": 77.0700
+    },
+    "wards": ["Ward 34 - Mangolpuri B", "Ward 35 - Mangolpuri C", "Ward 36 - Mangolpuri D"]
+  },
+  {
+    "eci_code": "DL-VS-13",
+    "name": "Rohini",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Vijender Gupta",
+    "mla_party": "BJP",
+    "mla_phone_demo": "9999999913",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7300,
+      "south": 28.6900,
+      "east": 77.1500,
+      "west": 77.0900
+    },
+    "wards": ["Ward 37 - Rohini C", "Ward 38 - Rohini D", "Ward 39 - Rohini E"]
+  },
+  {
+    "eci_code": "DL-VS-14",
+    "name": "Shalimar Bagh",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Bandana Kumari",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999914",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7200,
+      "south": 28.6800,
+      "east": 77.1800,
+      "west": 77.1300
+    },
+    "wards": ["Ward 40 - Shalimar Bagh A", "Ward 41 - Shalimar Bagh B", "Ward 42 - Pitampura"]
+  },
+  {
+    "eci_code": "DL-VS-15",
+    "name": "Shakur Basti",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North West Delhi",
+    "mla_name": "Satyendar Kumar Jain",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999915",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6800,
+      "south": 28.6500,
+      "east": 77.1500,
+      "west": 77.1000
+    },
+    "wards": ["Ward 43 - Shakurpur", "Ward 44 - Saraswati Vihar", "Ward 45 - Rani Bagh"]
+  },
+  {
+    "eci_code": "DL-VS-16",
+    "name": "Tri Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Preeti Tomar",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999916",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6900,
+      "south": 28.6600,
+      "east": 77.1700,
+      "west": 77.1200
+    },
+    "wards": ["Ward 46 - Tri Nagar", "Ward 47 - Rampura", "Ward 48 - Ganeshpura"]
+  },
+  {
+    "eci_code": "DL-VS-17",
+    "name": "Wazirpur",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Rajesh Gupta",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999917",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7100,
+      "south": 28.6700,
+      "east": 77.2000,
+      "west": 77.1400
+    },
+    "wards": ["Ward 49 - Wazirpur", "Ward 50 - Ashok Vihar", "Ward 51 - Satyawati Colony"]
+  },
+  {
+    "eci_code": "DL-VS-18",
+    "name": "Model Town",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "North Delhi",
+    "mla_name": "Akhilesh Pati Tripathi",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999918",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.7100,
+      "south": 28.6800,
+      "east": 77.2100,
+      "west": 77.1700
+    },
+    "wards": ["Ward 52 - Model Town A", "Ward 53 - Sangam Park", "Ward 54 - Gujranwala Town"]
+  },
+  {
+    "eci_code": "DL-VS-19",
+    "name": "Sadar Bazar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "mla_name": "Som Dutt",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999919",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6700,
+      "south": 28.6400,
+      "east": 77.2200,
+      "west": 77.1900
+    },
+    "wards": ["Ward 55 - Sadar Bazar", "Ward 56 - Kishanganj", "Ward 57 - Deputy Ganj"]
+  },
+  {
+    "eci_code": "DL-VS-20",
+    "name": "Chandni Chowk",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "mla_name": "Parlad Singh Sawhney",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999920",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6700,
+      "south": 28.6500,
+      "east": 77.2400,
+      "west": 77.2100
+    },
+    "wards": ["Ward 58 - Chandni Chowk", "Ward 59 - Jama Masjid", "Ward 60 - Delhi Gate"]
+  },
+  {
+    "eci_code": "DL-VS-21",
+    "name": "Matia Mahal",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "mla_name": "Shoaib Iqbal",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999921",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6500,
+      "south": 28.6300,
+      "east": 77.2500,
+      "west": 77.2200
+    },
+    "wards": ["Ward 61 - Matia Mahal", "Ward 62 - Bazar Sita Ram", "Ward 63 - Lal Kuan"]
+  },
+  {
+    "eci_code": "DL-VS-22",
+    "name": "Ballimaran",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "mla_name": "Imran Hussain",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999922",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6600,
+      "south": 28.6400,
+      "east": 77.2300,
+      "west": 77.2000
+    },
+    "wards": ["Ward 64 - Ballimaran", "Ward 65 - Ram Nagar", "Ward 66 - Qasabpura"]
+  },
+  {
+    "eci_code": "DL-VS-23",
+    "name": "Karol Bagh",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "mla_name": "Vishesh Ravi",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999923",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6600,
+      "south": 28.6300,
+      "east": 77.2100,
+      "west": 77.1800
+    },
+    "wards": ["Ward 67 - Karol Bagh", "Ward 68 - Dev Nagar", "Ward 69 - Beadon Pura"]
+  },
+  {
+    "eci_code": "DL-VS-24",
+    "name": "Patel Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "Central Delhi",
+    "mla_name": "Raaj Kumar Anand",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999924",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6600,
+      "south": 28.6300,
+      "east": 77.1800,
+      "west": 77.1400
+    },
+    "wards": ["Ward 70 - Patel Nagar", "Ward 71 - Baljit Nagar", "Ward 72 - Ranjit Nagar"]
+  },
+  {
+    "eci_code": "DL-VS-25",
+    "name": "Moti Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Shiv Charan Goel",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999925",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6700,
+      "south": 28.6400,
+      "east": 77.1600,
+      "west": 77.1200
+    },
+    "wards": ["Ward 73 - Moti Nagar", "Ward 74 - Kirti Nagar", "Ward 75 - Karampura"]
+  },
+  {
+    "eci_code": "DL-VS-26",
+    "name": "Madipur",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Girish Soni",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999926",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6700,
+      "south": 28.6400,
+      "east": 77.1300,
+      "west": 77.1000
+    },
+    "wards": ["Ward 76 - Madipur", "Ward 77 - Punjabi Bagh", "Ward 78 - West Patel Nagar"]
+  },
+  {
+    "eci_code": "DL-VS-27",
+    "name": "Rajouri Garden",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Dhanwati Chandela",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999927",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6500,
+      "south": 28.6200,
+      "east": 77.1300,
+      "west": 77.1000
+    },
+    "wards": ["Ward 79 - Rajouri Garden", "Ward 80 - Tagore Garden", "Ward 81 - Vishnu Garden"]
+  },
+  {
+    "eci_code": "DL-VS-28",
+    "name": "Hari Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Raj Kumari Dhillon",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999928",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6400,
+      "south": 28.6100,
+      "east": 77.1200,
+      "west": 77.0800
+    },
+    "wards": ["Ward 82 - Hari Nagar", "Ward 83 - Subhash Nagar", "Ward 84 - Mayapuri"]
+  },
+  {
+    "eci_code": "DL-VS-29",
+    "name": "Tilak Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Jarnail Singh",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999929",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6400,
+      "south": 28.6200,
+      "east": 77.1000,
+      "west": 77.0700
+    },
+    "wards": ["Ward 85 - Tilak Nagar", "Ward 86 - Khyala", "Ward 87 - Chaukhandi"]
+  },
+  {
+    "eci_code": "DL-VS-30",
+    "name": "Janakpuri",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Rajesh Rishi",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999930",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6300,
+      "south": 28.6000,
+      "east": 77.1000,
+      "west": 77.0600
+    },
+    "wards": ["Ward 88 - Janakpuri South", "Ward 89 - Janakpuri West", "Ward 90 - Milap Nagar"]
+  },
+  {
+    "eci_code": "DL-VS-31",
+    "name": "Vikaspuri",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Mahinder Yadav",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999931",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6500,
+      "south": 28.6100,
+      "east": 77.0800,
+      "west": 77.0200
+    },
+    "wards": ["Ward 91 - Vikaspuri", "Ward 92 - Hastsal", "Ward 93 - Kunwar Singh Nagar"]
+  },
+  {
+    "eci_code": "DL-VS-32",
+    "name": "Uttam Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "West Delhi",
+    "mla_name": "Naresh Balyan",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999932",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6300,
+      "south": 28.6000,
+      "east": 77.0700,
+      "west": 77.0200
+    },
+    "wards": ["Ward 94 - Uttam Nagar", "Ward 95 - Bindapur", "Ward 96 - Milap Enclave"]
+  },
+  {
+    "eci_code": "DL-VS-33",
+    "name": "Dwarka",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "South West Delhi",
+    "mla_name": "Vinay Mishra",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999933",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6300,
+      "south": 28.5700,
+      "east": 77.0800,
+      "west": 77.0100
+    },
+    "wards": ["Ward 97 - Dwarka A", "Ward 98 - Dwarka B", "Ward 99 - Dwarka C"]
+  },
+  {
+    "eci_code": "DL-VS-34",
+    "name": "Matiala",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "South West Delhi",
+    "mla_name": "Gulab Singh",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999934",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6300,
+      "south": 28.5600,
+      "east": 77.0600,
+      "west": 76.9900
+    },
+    "wards": ["Ward 100 - Matiala", "Ward 101 - Kakrola", "Ward 102 - Nawada"]
+  },
+  {
+    "eci_code": "DL-VS-35",
+    "name": "Najafgarh",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "South West Delhi",
+    "mla_name": "Kailash Gahlot",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999935",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6200,
+      "south": 28.5500,
+      "east": 77.0100,
+      "west": 76.8800
+    },
+    "wards": ["Ward 103 - Najafgarh", "Ward 104 - Dichaon Kalan", "Ward 105 - Roshanpura"]
+  },
+  {
+    "eci_code": "DL-VS-36",
+    "name": "Bijwasan",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "South West Delhi",
+    "mla_name": "Bhupinder Singh Joon",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999936",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.5700,
+      "south": 28.4900,
+      "east": 77.1000,
+      "west": 77.0200
+    },
+    "wards": ["Ward 106 - Bijwasan", "Ward 107 - Kapashera", "Ward 108 - Samalka"]
+  },
+  {
+    "eci_code": "DL-VS-37",
+    "name": "Palam",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "South West Delhi",
+    "mla_name": "Rekha Gupta",
+    "mla_party": "BJP",
+    "mla_phone_demo": "9999999937",
+    "mla_photo_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
+    "geo_bounds": {
+      "north": 28.6100,
+      "south": 28.5600,
+      "east": 77.1200,
+      "west": 77.0500
+    },
+    "wards": ["Ward 135 - Palam Village", "Ward 136 - Raj Nagar", "Ward 137 - Sadh Nagar", "Ward 138 - Manglapuri", "Ward 139 - Nasirpur", "Ward 140 - Mahavir Enclave"]
+  },
+  {
+    "eci_code": "DL-VS-38",
+    "name": "Delhi Cantt",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "mla_name": "Virender Singh Kadian",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999938",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6100,
+      "south": 28.5500,
+      "east": 77.1600,
+      "west": 77.0800
+    },
+    "wards": ["Ward 109 - Delhi Cantt", "Ward 110 - Sadar Bazar Cantt"]
+  },
+  {
+    "eci_code": "DL-VS-39",
+    "name": "Rajinder Nagar",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "mla_name": "Durgesh Pathak",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999939",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6400,
+      "south": 28.6100,
+      "east": 77.2000,
+      "west": 77.1500
+    },
+    "wards": ["Ward 111 - Rajinder Nagar", "Ward 112 - Inderpuri", "Ward 113 - Karampura East"]
+  },
+  {
+    "eci_code": "DL-VS-40",
+    "name": "New Delhi",
+    "type": "Vidhan Sabha",
+    "state": "Delhi",
+    "district": "New Delhi",
+    "mla_name": "Arvind Kejriwal",
+    "mla_party": "AAP",
+    "mla_phone_demo": "9999999940",
+    "mla_photo_url": "",
+    "geo_bounds": {
+      "north": 28.6300,
+      "south": 28.5800,
+      "east": 77.2300,
+      "west": 77.1900
+    },
+    "wards": ["Ward 114 - Gole Market", "Ward 115 - Bengali Market", "Ward 116 - Kidwai Nagar"]
+  },
+  {
+    "eci_code": "UP-VS-171",
+    "name": "Lucknow West",
+    "type": "Vidhan Sabha",
+    "state": "Uttar Pradesh",
+    "district": "Lucknow",
+    "mla_name": "Armaan Khan",
+    "mla_party": "SP",
+    "mla_phone_demo": "9999999997",
+    "mla_photo_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
+    "geo_bounds": {
+      "north": 26.8900,
+      "south": 26.8300,
+      "east": 80.9100,
+      "west": 80.8400
+    },
+    "wards": ["Ward 12 - Chowk", "Ward 15 - Alamnagar", "Ward 23 - Bazar Khala", "Ward 34 - Talkatora"]
+  },
+  {
+    "eci_code": "KA-VS-176",
+    "name": "Bengaluru South",
+    "type": "Vidhan Sabha",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "mla_name": "M. Krishnappa",
+    "mla_party": "BJP",
+    "mla_phone_demo": "9999999996",
+    "mla_photo_url": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80",
+    "geo_bounds": {
+      "north": 12.9200,
+      "south": 12.8400,
+      "east": 77.6200,
+      "west": 77.5300
+    },
+    "wards": ["Ward 184 - Uttarahalli", "Ward 185 - Yelachenahalli", "Ward 196 - Anjanapura", "Ward 197 - Vasanthapura"]
+  }
+]

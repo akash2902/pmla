@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+.dark {
+  --background: #090d16;
+  --foreground: #f8fafc;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  overflow-x: hidden;
+  font-family: var(--font-geist-sans), sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Glassmorphism styling */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 
+    0 8px 32px 0 rgba(31, 38, 135, 0.04),
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.8),
+    0 10px 40px -10px rgba(148, 163, 184, 0.15);
+}
+
+.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 
+    0 8px 32px 0 rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.05),
+    0 10px 40px -10px rgba(0, 0, 0, 0.4);
+}
+
+/* Neumorphic shadow layers */
+.soft-neumorphic {
+  box-shadow: 
+    6px 6px 16px rgba(163, 177, 198, 0.15), 
+    -6px -6px 16px rgba(255, 255, 255, 0.8);
+}
+
+.dark .soft-neumorphic {
+  box-shadow: 
+    6px 6px 16px rgba(0, 0, 0, 0.3), 
+    -6px -6px 16px rgba(30, 41, 59, 0.2);
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glowing effects */
+.glow-red {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+  animation: pulse-red 2s infinite alternate;
+}
+.glow-blue {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+  animation: pulse-blue 2s infinite alternate;
+}
+.glow-yellow {
+  box-shadow: 0 0 15px rgba(234, 179, 8, 0.4);
+  animation: pulse-yellow 2s infinite alternate;
+}
+.glow-green {
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+  animation: pulse-green 2s infinite alternate;
+}
+.glow-orange {
+  box-shadow: 0 0 15px rgba(249, 115, 22, 0.4);
+  animation: pulse-orange 2s infinite alternate;
+}
+.glow-gold {
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.55);
+  animation: pulse-gold 2s infinite alternate;
+}
+
+@keyframes pulse-red {
+  0% { box-shadow: 0 0 6px rgba(239, 68, 68, 0.3); }
+  100% { box-shadow: 0 0 16px rgba(239, 68, 68, 0.7); }
+}
+@keyframes pulse-blue {
+  0% { box-shadow: 0 0 6px rgba(59, 130, 246, 0.3); }
+  100% { box-shadow: 0 0 16px rgba(59, 130, 246, 0.7); }
+}
+@keyframes pulse-yellow {
+  0% { box-shadow: 0 0 6px rgba(234, 179, 8, 0.3); }
+  100% { box-shadow: 0 0 16px rgba(234, 179, 8, 0.7); }
+}
+@keyframes pulse-green {
+  0% { box-shadow: 0 0 6px rgba(34, 197, 94, 0.3); }
+  100% { box-shadow: 0 0 16px rgba(34, 197, 94, 0.7); }
+}
+@keyframes pulse-orange {
+  0% { box-shadow: 0 0 6px rgba(249, 115, 22, 0.3); }
+  100% { box-shadow: 0 0 16px rgba(249, 115, 22, 0.7); }
+}
+@keyframes pulse-gold {
+  0% { box-shadow: 0 0 10px rgba(245, 158, 11, 0.45); }
+  100% { box-shadow: 0 0 22px rgba(245, 158, 11, 0.8); }
+}
+
+/* Custom background blur meshes */
+.bg-mesh {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.mesh-circle-1 {
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 50%;
+  height: 50%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(219, 234, 254, 0.6) 0%, rgba(219, 234, 254, 0) 70%);
+  filter: blur(60px);
+}
+.dark .mesh-circle-1 {
+  background: radial-gradient(circle, rgba(29, 78, 216, 0.12) 0%, rgba(29, 78, 216, 0) 70%);
+}
+
+.mesh-circle-2 {
+  position: absolute;
+  bottom: -10%;
+  right: -10%;
+  width: 60%;
+  height: 60%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(251, 207, 232, 0.5) 0%, rgba(251, 207, 232, 0) 70%);
+  filter: blur(80px);
+}
+.dark .mesh-circle-2 {
+  background: radial-gradient(circle, rgba(109, 40, 217, 0.12) 0%, rgba(109, 40, 217, 0) 70%);
+}
+
+.mesh-circle-3 {
+  position: absolute;
+  top: 45%;
+  left: 30%;
+  width: 40%;
+  height: 40%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(254, 243, 199, 0.5) 0%, rgba(254, 243, 199, 0) 70%);
+  filter: blur(60px);
+}
+.dark .mesh-circle-3 {
+  background: radial-gradient(circle, rgba(234, 88, 12, 0.07) 0%, rgba(234, 88, 12, 0) 70%);
+}
